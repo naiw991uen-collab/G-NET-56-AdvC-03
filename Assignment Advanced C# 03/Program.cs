@@ -181,6 +181,60 @@
             //Console.WriteLine($"Values: {string.Join(", ", PhoneBook.Values)}");
 
             #endregion
+
+            #region Exercise 4
+
+            //// answer point number 1
+            //HashSet<string> Emails = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+
+            //// answer point number 2
+            //Emails.Add("ahmed@test.com");
+            //Emails.Add("AHMED@test.com");
+            //Emails.Add("sara@test.com");
+            //Emails.Add("Sara@test.com");
+            //Console.WriteLine("=== Emails Stored ===");
+            //foreach (var email in Emails) 
+            //{
+            //    Console.WriteLine(email);
+            //}
+            //Console.WriteLine();
+
+            //// answer point number 3
+            //Console.WriteLine("=== Count ===");
+            //Console.WriteLine($"Count: {Emails.Count}");
+            //Console.WriteLine("Explanation: HashSet used with StringComparer.OrdinalIgnoreCase treats");
+            //Console.WriteLine("'ahmed@test.com' and 'AHMED@test.com' as the SAME value (case ignored),");
+            //Console.WriteLine("same for 'sara@test.com' and 'Sara@Test.Com'. Since a HashSet only stores");
+            //Console.WriteLine("unique values, only the FIRST occurrence of each is kept -> Count = 2.");
+            //Console.WriteLine();
+
+            //// answer point number 4
+            //HashSet<int> SetA = [1, 2, 3, 4, 5];
+            //HashSet<int> SetB = [4, 5, 6, 7, 8];
+
+            //// answer point number 5
+            //Console.WriteLine("=== Set Operations ===");
+
+            //HashSet<int> unionSet = new HashSet<int>(SetA);
+            //unionSet.UnionWith(SetB);
+            //Console.WriteLine($"UnionWith: {string.Join(", ", unionSet)}");
+
+            //HashSet<int> intersectSet = new HashSet<int>(SetA);
+            //intersectSet.IntersectWith(SetB);
+            //Console.WriteLine($"IntersectWith: {string.Join(", ", intersectSet)}");
+
+            //HashSet<int> exceptSet = new HashSet<int>(SetA);
+            //exceptSet.ExceptWith(SetB);
+            //Console.WriteLine($"ExceptWith: {string.Join(", ", exceptSet)}");
+            //Console.WriteLine();
+
+            //// answer point number 6
+            //Console.WriteLine("=== Subset Check ===");
+            //HashSet<int> checkset = new HashSet<int> { 1, 2 };
+            //bool isSubset = checkset.IsSubsetOf(SetA);
+            //Console.WriteLine($"{{1, 2}} is a subset of Set A: {isSubset}");
+
+            #endregion
         }
     }
 }
