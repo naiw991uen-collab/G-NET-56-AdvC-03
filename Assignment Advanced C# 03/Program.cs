@@ -61,6 +61,60 @@
 
 
             #endregion
+
+            #region Exercise 2
+
+            //// answer point number 1
+            //SortedDictionary<int, string> LeaderBoard = new SortedDictionary<int, string>()
+            //{
+            //    { 500 , "Ahmed" },
+            //    {200 , "Sara" },
+            //    {800 , "Ali" },
+            //    {350 , "Mona"}
+            //};
+
+            //// answer point number 2
+            //Console.WriteLine("=== Leaderboard (Sorted by Score) ===");
+            //foreach (var pair in LeaderBoard) 
+            //{
+            //    Console.WriteLine($"Score: {pair.Key} - Player: {pair.Value}");
+            //}
+            //Console.WriteLine();
+
+            //// answer point number 3
+            //var FirstAccess = LeaderBoard.FirstOrDefault();
+            //Console.WriteLine("=== First Access ===");
+            //Console.WriteLine($"Fisrt Key: {FirstAccess.Key}");
+            //Console.WriteLine($"Fisrt Value: {FirstAccess.Value}");
+            //Console.WriteLine();
+
+            //// answer point number 4
+            //bool ScoreExists = LeaderBoard.ContainsKey(500);
+            //Console.WriteLine("===  Check Score 500  ===");
+            //Console.WriteLine($"Score 500 Exists: {ScoreExists}");
+            //Console.WriteLine();
+
+            //// answer point number 5
+            //Console.WriteLine("=== Safely Get Score 999 ====");
+            //if (LeaderBoard.TryGetValue(999, out string? player))
+            //{
+            //    Console.WriteLine($"Player With Score 999: {player}");
+            //}
+            //else 
+            //{
+            //    Console.WriteLine("No Player Found With Score 999");
+            //}
+            //Console.WriteLine();
+
+            //// answer point number 6
+            //LeaderBoard.Remove(200);
+            //Console.WriteLine("=== Updated Leaderboard ===");
+            //foreach (var pair in LeaderBoard)
+            //{
+            //    Console.WriteLine($"Score: {pair.Key} - Player: {pair.Value}");
+            //}
+
+            #endregion
         }
     }
 }
