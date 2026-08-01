@@ -277,6 +277,58 @@
 
 
             #endregion
+
+            #region Exercise 6
+
+            //// Create a Stack<string> for browser history
+            //Stack<string> BrowserHistory = new Stack<string>();
+
+            //// answer point number 1
+            //BrowserHistory.Push("google.com");
+            //BrowserHistory.Push("github.com");
+            //BrowserHistory.Push("stackoverflow.com");
+            //BrowserHistory.Push("youtube.com");
+            //BrowserHistory.Push("claude.ai");
+
+            //Console.WriteLine("=== Browser History ===");
+            //Console.WriteLine(string.Join(", ", BrowserHistory));
+            //Console.WriteLine();
+
+            //// answer point number 2
+            //Console.WriteLine("=== Current Page ===");
+            //string currentPage = BrowserHistory.Peek();
+            //Console.WriteLine("Currently on: " + currentPage);
+            //Console.WriteLine();
+
+            //// answer point number 3
+            //Console.WriteLine("=== Pressing Back 3 Times ===");
+            //for (int i = 0; i < 3; i++)
+            //{
+            //    string leftPage = BrowserHistory.Pop();
+            //    Console.WriteLine("Leaving: " + leftPage);
+            //}
+            //Console.WriteLine();
+
+            //// anwer point number 4
+            //Console.WriteLine("=== Current Page After Going Back ===");
+            //Console.WriteLine("Currently on: " + BrowserHistory.Peek());
+            //Console.WriteLine();
+
+            //// answer point number 5
+            //Console.WriteLine("=== TryPop Until Empty, Then Try Again ===");
+
+            //while (BrowserHistory.Count > 0)
+            //{
+            //    BrowserHistory.Pop();
+            //}
+
+            //bool success = BrowserHistory.TryPop(out string? result);
+            //Console.WriteLine("TryPop succeeded: " + success);
+            //Console.WriteLine("Result value: " + (result ?? "null"));
+        
+
+            #endregion
+
         }
     }
 }
