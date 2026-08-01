@@ -115,6 +115,72 @@
             //}
 
             #endregion
+
+            #region Exercise 3
+
+            // answer point number 1
+            //Dictionary<string, string> PhoneBook = new Dictionary<string, string>()
+            //{
+            //     { "Ahmed", "01011111111" },
+            //    { "Sara", "01022222222" },
+            //    { "Ali", "01033333333" },
+            //    { "Mona", "01044444444" }
+            //};
+
+            //Console.WriteLine("=== Initial Phone Book ===");
+            //foreach (var phone in PhoneBook) 
+            //{
+            //    Console.WriteLine($"Name: {phone.Key} -> Phone Number: {phone.Value}");
+            //}
+            //Console.WriteLine();
+
+            //// answer point 2
+            //PhoneBook["Omar"] = "01055555555";
+            //Console.WriteLine("=== After Adding 'Omar' Using [] ===");
+            //foreach(var phone in PhoneBook)
+            //{
+            //    Console.WriteLine($"Name: {phone.Key} -> Phone Number: {phone.Value}");
+            //}
+            //Console.WriteLine();
+
+            //// answer point 3
+            //Console.WriteLine("=== Adding Duplicate Using .Add() ===");
+            //try
+            //{
+            //    PhoneBook.Add("Sara", "01022222222");
+            //}
+            //catch (Exception ex) 
+            //{
+            //    Console.WriteLine($"Error: {ex.Message}");
+            //}
+            //Console.WriteLine();
+
+            //// answer point 4
+            //Console.WriteLine("=== Adding Duplicate Using .TryAdd() ===");
+            //bool Added = PhoneBook.TryAdd("Sara", "01022222222");
+            //Console.WriteLine($"Try Add Success: {Added}");
+            //Console.WriteLine();
+
+            //// answeer point number 5
+            //Console.WriteLine("=== Search for Non-Existent Contact ===");
+            //string nameToSearch = "Nasr";
+            //bool Exists = PhoneBook.ContainsKey(nameToSearch);
+            //Console.WriteLine($" {nameToSearch} exists in phone number: {Exists}");
+            //Console.WriteLine();
+
+            ////answer point number 6
+            //Console.WriteLine("=== Get Contact with Fallback ===");
+            //string targetName = "Nasr";
+            //string Phone = PhoneBook.TryGetValue(targetName, out string? number) ? number : "Not Found";
+            //Console.WriteLine($"{targetName} Number: {Phone}");
+            //Console.WriteLine();
+
+            //// answer point number 7
+            //Console.WriteLine("===  All Keys and Values ===");
+            //Console.WriteLine($"Keys: {string.Join(", ", PhoneBook.Keys)}");
+            //Console.WriteLine($"Values: {string.Join(", ", PhoneBook.Values)}");
+
+            #endregion
         }
     }
 }
