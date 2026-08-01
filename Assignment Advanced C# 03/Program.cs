@@ -235,6 +235,48 @@
             //Console.WriteLine($"{{1, 2}} is a subset of Set A: {isSubset}");
 
             #endregion
+
+            #region Exercise 5
+
+            //// Create a Queue<string> and enqueue 5 documents
+            //Queue<string> PrinterQueue = new Queue<string>();
+            //PrinterQueue.Enqueue("Report.pdf");
+            //PrinterQueue.Enqueue("Invoice.pdf");
+            //PrinterQueue.Enqueue("Letter.pdf");
+            //PrinterQueue.Enqueue("Resume.pdf");
+            //PrinterQueue.Enqueue("Photo.jpg");
+
+            //// answer point number 1
+            //Console.WriteLine("=== Queue Contents ===");
+            //Console.WriteLine($"Documents: {string.Join(", " , PrinterQueue)}");
+            //Console.WriteLine($"Count: {PrinterQueue.Count}");
+            //Console.WriteLine();
+
+            //// answer point number 2
+            //Console.WriteLine("=== Peek Next Document ===");
+            //string NextDocument = PrinterQueue.Peek();
+            //Console.WriteLine($"Next to Print: {NextDocument}");
+            //Console.WriteLine($"Count After Peek: {PrinterQueue.Count}");
+            //Console.WriteLine();
+
+            //// answer point number 3
+            //Console.WriteLine("=== Processing the Queue ===");
+
+            //while (PrinterQueue.Count > 0)
+            //{
+            //    string document = PrinterQueue.Dequeue();
+            //    Console.WriteLine("Printing: " + document);
+            //}
+            //Console.WriteLine();
+
+            //// answer point number 4
+            //Console.WriteLine("=== TryDequeue on Empty Queue ===");
+            //bool success = PrinterQueue.TryDequeue(out string? result);
+            //Console.WriteLine($"Try Successed: {success}");
+            //Console.WriteLine($"Result: {result ?? "null"}");
+
+
+            #endregion
         }
     }
 }
